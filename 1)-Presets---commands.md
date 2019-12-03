@@ -35,8 +35,8 @@ Pre = Preset, L = Line, nn = _line number_
 
 
 
-### 2) Write a Preset layer to The NDLR. NOTE: This requires 10 layer writes for ONE
-### full preset.
+### 2) Write a Preset layer to The NDLR.
+NOTE: This requires 10 layer Writes for each preset.
 
 **Command**: `<PreL##-(20 x params)>, (## = 01-10)`
 
