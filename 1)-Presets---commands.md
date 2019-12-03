@@ -80,7 +80,7 @@ the "e" with a "V".
 
 ### 3) Store (STR) a preset to The NDLR memory.
 
-**Command**: <STRPre#>, (# = 1-8)
+**Command**: `<STRPre#>, (# = 1-8)`
 
 **Send**: `<STRPre5>`
 
