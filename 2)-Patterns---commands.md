@@ -103,12 +103,9 @@ There is a verbose mode if you want some feedback on errors "ERRxx", switch the 
 > ERR31
 
 ### 3) Save a Pattern to The NDLR memory.
-**Command**: 
-`<STRPatt##>, (## = 21-40)`
+**Command**: `<STRPatt##>, (## = 21-40)`
 
-**Send**: 
-
-`<STRPatt31>`
+**Send**: `<STRPatt31>`
 
 **Result**: 
 
