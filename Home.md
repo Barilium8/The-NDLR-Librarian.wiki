@@ -322,15 +322,17 @@ with a "V".
 > ERR39
 
 ### 3) Save a Rhythm to The NDLR memory.
-Command: <STRRhym##>, (## = 21-40)
-send: <STRRhym31>
-result: SUCCESS31
+
+**Command**: `<STRRhym##>, (## = 21-40)`
+
+**Send**: `<STRRhym31>`
+
+**Result**:
+> SUCCESS31
 
 ## The NDLR CHORD SEQUENCES…
 ### 1) Read the Chord Seqs from all 5 NDLR memory slots (1-5).
-The results are formatted
-the same way the Write command expects. Note there is no carriage return between the
-“<…>”.
+The results are formatted the same way the Write command expects. Note there is no carriage return between the “<…>”.
 
 **Command**: `<d>`
 
@@ -367,6 +369,7 @@ Dump Chord Sequence:
 
 ### 2) Write a Chord Seq to The NDLR. 
 Note there is no carriage return between the “<…>”.
+
 **Command**: `<CSeq#-(18 x 5 ‘A’ values), (8 x 2 ‘B’ values)>, #=1-5.
 ‘A’ (Chord Attribs) val1-5: beat=0-32, Deg=1-7, Type=1-7, Key=1-12, Mode=1-15.
 ‘B’ (Section Repeat) val1-2: ChordSec=1-3, Repeats=0-8.`
@@ -377,6 +380,7 @@ Note there is no carriage return between the “<…>”.
 1,2,2,1,1,2,3,2,2,2,1,0,1,0,1,0>
 
 **Result**: 
+
 > SUCCESS3
 
 There is a verbose mode if you want some feedback on errors "ERRxx", switch the "e"
