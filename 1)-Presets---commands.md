@@ -1,7 +1,7 @@
 ## The NDLR PRESETS…
 
-### 1) Read a preset from all or one of The NDLR memory slots, 1-8. The results are
-### formatted the same way the Write command expects.
+### 1) Read a preset from all or one of The NDLR memory slots, 1-8.
+The results are formatted the same way the Write command expects.
 
 **Command**: `<a> or <a#>, (# = 1-8)`
 
