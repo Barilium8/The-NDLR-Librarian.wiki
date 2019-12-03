@@ -8,7 +8,7 @@ The results are formatted the same way the Write command expects. Note there is 
 
 **Result**:
 
-Dump Chord Sequence:
+> Dump Chord Sequence:
 
 > <CSeq1-10,0,1,1,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,
 > 0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,0,1,1,1,1,
